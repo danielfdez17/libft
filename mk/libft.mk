@@ -140,6 +140,6 @@ re: ## Rebuilds the library
 
 .PHONY: norminette
 norminette: ## Checks the code with Norminette
-	$(call RUN_AND_LOG, norminette $(INCLUDES_DIR) $(LIBFT_SOURCES_DIR) | grep Error || echo "$(LIBFT) $(GREEN)Norminette passed!$(RESET)",$(LIBFT) $(BLUE)Norminette checked!$(RESET))
+	@$(RUN_AND_LOG) "$(SUCCESS) $(LIBFT) Norminette passed!" -- norminette $(INCLUDES_DIR) $(LIBFT_SOURCES_DIR)
 
 # .DEFAULT_GOAL := all
